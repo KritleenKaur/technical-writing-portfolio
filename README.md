@@ -26,5 +26,5 @@ Welcome to my technical writing portfolio. I am a **Technical Writer and Softwar
 
 ## Contact
 * **Location:** Ontario, Canada (Open to Remote)
-* **LinkedIn:** linkedin.com/in/kritleen-kaur
+* **LinkedIn:** [linkedin.com/in/kritleen-kaur](https://www.linkedin.com/in/kritleen-kaur/)
 * **Email:** kkaurk2000@gmail.com
