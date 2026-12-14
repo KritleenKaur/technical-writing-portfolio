@@ -2,6 +2,8 @@
 
 Welcome to my technical writing portfolio. I am a **Technical Writer and Software Engineer** with 4+ years of experience translating complex cloud architectures, REST APIs, data pipelines, and AI workflows into clear, developer-friendly and user-focused documentation.
 
+**[Download My Technical Writer Resume (PDF)](./Kritleen_Kaur_Technical_Writer_Resume.pdf)**
+
 ## Writing Samples (10 Core Document Types)
 
 | # | Document Type | Sample Title | Target Audience |
@@ -23,6 +25,6 @@ Welcome to my technical writing portfolio. I am a **Technical Writer and Softwar
 * **Diagramming:** Mermaid.js (embedded directly in Markdown)
 
 ## Contact
-* **Location:** Ottawa, ON (Open to Remote / Toronto)
-* **LinkedIn:** www.linkedin.com/in/kritleen-kaur
+* **Location:** Ontario, Canada (Open to Remote)
+* **LinkedIn:** linkedin.com/in/kritleen-kaur
 * **Email:** kkaurk2000@gmail.com
